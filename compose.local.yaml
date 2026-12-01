@@ -1,0 +1,7 @@
+services:
+  app:
+    build:
+      target: build
+    image: fitness-build:latest
+    working_dir: /app
+    entrypoint: ["sh", "-c", "exec java -jar /app/build/libs/*.jar"]
